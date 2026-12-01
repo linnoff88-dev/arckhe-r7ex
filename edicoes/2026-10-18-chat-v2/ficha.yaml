@@ -8,7 +8,7 @@ plano:
   destino: https://linnoff88-dev.github.io/arckhe-/
 marca: ARCKHÉ · DO CHAT AO AGENTE
 selo: EVENTOS ARCKHÉ
-fonte: '<b>linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72</b> · imagens: ilustraçêo · print da página'
+fonte: '<b>https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72</b> · imagens: ilustraçêo · print da página'
 abertura:
   branco: VOCÊ AINDA COPIA E COLA?
   destaque: 'SAI NA FRENTE: DO CHAT AO AGENTE'
@@ -72,7 +72,7 @@ partes:
   fala: Por isso eu criei o curso Do chat ao agente, um passo a passo do zero.
   print:
     url: https://linnoff88-dev.github.io/arckhe-/
-    selo: linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72
+    selo: https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72
   painel:
     k: DO CHAT AO AGENTE
     itens:

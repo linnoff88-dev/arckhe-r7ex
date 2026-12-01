@@ -1,7 +1,7 @@
 #!/bin/bash
 # Espera o agente do explicavideo submeter o avatar dele primeiro (flag), até 90 min; depois põe este r7ex na produçêo.
 FLAG=/home/nmaldaner/projetos/wifi/longrun/2026-11-05-protegendo-seus-repos/heygen-explicavideo-submetido.flag
-ED=/home/nmaldaner/projetos/r7ex/edicoes/2026-11-05-protegendo-seus-repos
+ED=/home/nmaldaner/projetos/arckhe-r7ex/edicoes/2026-11-05-protegendo-seus-repos
 LOG=$ED/espera-explicavideo.log
 for i in $(seq 1 90); do
   [ -f "$FLAG" ] && { echo "$(date '+%F %T') flag encontrada" >> "$LOG"; break; }

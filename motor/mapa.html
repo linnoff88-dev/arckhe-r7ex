@@ -228,7 +228,36 @@ body.limpo .pino .pt{width:30px;height:30px}
 #diag .gd .seta{height:92px}#diag .gd .dt{font-size:40px;margin-bottom:40px}
 #diag .gd .hub .no{width:400px;padding:26px 30px}#diag .gd .hub .no .ic{font-size:70px}#diag .gd .hub .no .tx{font-size:50px}
 #diag .gd .hub .cx{width:360px;height:360px}#diag .gd .hub .cx .ic{font-size:96px}#diag .gd .hub .cx .tx{font-size:46px}
-</style></head>
+
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
+</style>  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
 <body>
 <div id="mapa"></div>
 <div id="vinheta"></div>

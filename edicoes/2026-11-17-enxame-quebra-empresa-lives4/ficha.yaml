@@ -19,7 +19,7 @@ plano:
     - "Caso interno ARCKHÉ (lote-135, 15–16/11/2026): um processo automático solto chamava a IA sem trava de cota e
       recebeu 12.619 recusas por limite em cerca de 34 horas (~400 por hora), sem parar no primeiro erro; a revisêo
       ficou parada nesse tempo. Corrigido em 17/11/2026 com trava de cota."
-    - "Kit gratuito enxame-antigravity (guia em linnoff88-dev.github.io/arckhe-/guia/): Ficha do Enxame com
+    - "Kit gratuito enxame-antigravity (guia em https://linnoff88-dev.github.io/arckhe-/guia/): Ficha do Enxame com
       dono por pedaço, quem confere, limite de workers, parar quando a cota acabar e nada de laço sem supervisêo."
 gancho:
   tipo: estatistica

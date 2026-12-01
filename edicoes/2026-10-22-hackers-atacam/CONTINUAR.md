@@ -18,12 +18,12 @@ Repo: `~/projetos/r7ex`. Pasta desta ediçêo: `edicoes/2026-10-22-hackers-ataca
    - Se falhar por âncora (palavra da fala que o whisper escreveu diferente, ex.: "Claude" → "Cloud"), ajuste a palavra
      `de:` do painel/lista em `ficha.yaml` para a forma transcrita e rode `fazer` de novo. Nêo mude o texto da fala.
 10. Revisar (revisor independente, outra chamada):
-    `cd ~/projetos/r7ex/producao && python3 -c "import sys;sys.argv=['x'];import producao as P;from pathlib import Path;print(P.revisar(Path('/home/nmaldaner/projetos/r7ex/edicoes/2026-10-22-hackers-atacam')))"`
+    `cd ~/projetos/arckhe-r7ex/producao && python3 -c "import sys;sys.argv=['x'];import producao as P;from pathlib import Path;print(P.revisar(Path('/home/nmaldaner/projetos/arckhe-r7ex/edicoes/2026-10-22-hackers-atacam')))"`
     Reprovado por DEFEITO (título errado, quadro preto, texto ilegível, marcaçêo crua, avatar ausente) → corrija e revise de
     novo (máx. 2 vezes). Sugestêo nêo para o vídeo.
 11. Entregar:
     - v3: `cd ~/projetos/r7ex && python3 r7ex.py enviar edicoes/2026-10-22-hackers-atacam` (anote o "msg N").
-    - YouTube **lives1, direto**: `cd ~/projetos/yt-pubx && ./yt-pubx publicar ~/projetos/r7ex/edicoes/2026-10-22-hackers-atacam/video.mp4 --canal lives1 --dry-run --contexto "<publicar.contexto da ficha.yaml>"`;
+    - YouTube **lives1, direto**: `cd ~/projetos/yt-pubx && ./yt-pubx publicar ~/projetos/arckhe-r7ex/edicoes/2026-10-22-hackers-atacam/video.mp4 --canal lives1 --dry-run --contexto "<publicar.contexto da ficha.yaml>"`;
       confira o título (perto de `publicar.titulo` da ficha, com #shorts) e publique com `--plano <pasta do trabalho>/plano.json`
       (mesmo comando, sem `--dry-run`). Short nêo leva thumb.
     - ARCKHÉytbot (links vêo aqui, nunca no v3):
@@ -46,7 +46,7 @@ Repo: `~/projetos/r7ex`. Pasta desta ediçêo: `edicoes/2026-10-22-hackers-ataca
     - Ensaio: `cd ~/projetos/telegramtopicosindex && venv/bin/python postar_topico.py --grupo ARCKHÉ.DEV --titulo "Hackers - Vêo atacar todo mundo" --texto ~/projetos/output/posts-telegram/2026-10-22-hackers-atacam.md --capa ~/projetos/output/posts-telegram/capas/hackers-atacam.jpg --fonte "📟 Pesquisa feita no terminal (Claude Code)"`
     - Envio: o mesmo + `--enviar`. Antes: hora fora de 23:20–23:55 e `lsof telegram_session.session` vazio (se ocupado, espere
       até 10 min; nêo mate processo alheio). Anote o link do tópico.
-13. Fechar: anote em `~/projetos/r7ex/edicoes/2026-10-22-hackers-atacam/PUBLICADO.md` os links (YouTube, v3 msg, ARCKHÉytbot msg,
+13. Fechar: anote em `~/projetos/arckhe-r7ex/edicoes/2026-10-22-hackers-atacam/PUBLICADO.md` os links (YouTube, v3 msg, ARCKHÉytbot msg,
     tópico). Grave `CONTINUAR.resultado` e avise no v3 (`bash ~/projetos/wifi/scripts/avisa-v3.sh "Terminei: …"`).
 
 ## Travas

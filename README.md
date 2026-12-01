@@ -57,7 +57,7 @@ o explicavideos nem o cardshorts.
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
 | 8 | Esperar o avatar | `r7ex.py avatar-conferir` (HeyGen, sêÂ³ leitura) atêÂ© "pronto" e baixa. **Minutos a horas** | ê¢Å¡â¢ê¯Â¸Â |
-| 9 | Montar | `r7ex.py fazer`: Codex desenha a **capa chocante** (com prova `capa/abertura.codex.json`; o render recusa sem ela, D24) e as imagens, prints, tempos das palavras, **ritmo** (`r7ex/ritmo.py`: fala esticada atêÂ© ~182 palavras/min, ~0,75 s de silêÂªncio antes da mêÂ¡xima, cartêÂ£o do comentêÂ¡rio 9 s depois da êÂºltima palavra com o gesto de comentar ê¢â¬â 28/10/2026), legenda, render e `build/folha.jpg` | ê¢Å¡â¢ê¯Â¸Â |
+| 9 | Montar | `r7ex.py fazer`: Codex desenha a **capa chocante** (com prova `capa/abertura.codex.json`; o render recusa sem ela, D24) e as imagens, prints, tempos das palavras, **ritmo** (`arckhe-r7ex/ritmo.py`: fala esticada atêÂ© ~182 palavras/min, ~0,75 s de silêÂªncio antes da mêÂ¡xima, cartêÂ£o do comentêÂ¡rio 9 s depois da êÂºltima palavra com o gesto de comentar ê¢â¬â 28/10/2026), legenda, render e `build/folha.jpg` | ê¢Å¡â¢ê¯Â¸Â |
 | 10 | Revisar | revisor (`producao/ia.yaml`, etapa `revisao_visual`) + `producao/revisor.md` lêÂª a folha: aprova, aprova com ê°Å¸Å¸Â¥ SUGESTêÆO ou para com o motivo | ê°Å¸Â¤â |
 | 11 | Entregar | `r7ex.py enviar` (v3) + `r7ex.py fila` (fila do canal); aviso "Terminei" no v3 | ê¢Å¡â¢ê¯Â¸Â |
 | 12 | Publicar | o timer da fila sobe 1 a cada 2 h (9 hê¢â¬â21 h) pelo yt-pubx e avisa no v3 | ê¢Å¡â¢ê¯Â¸Â |
@@ -143,9 +143,9 @@ mas sêÂ£o sempre 7 partes (~30ê¢â¬â37 s de fala + 9 s de cartê�
 O motor **nêÂ£o cria conteêÂºdo nem imagem**: ele **sincroniza e anima**. êâ° uma pêÂ¡gina web (`motor/mapa.html`) que vira vêÂ­deo.
 
 - **Recebe:**
-  - o avatar (HeyGen) e o tempo de cada palavra dele (`r7ex/retempo.py`, Whisper local);
+  - o avatar (HeyGen) e o tempo de cada palavra dele (`arckhe-r7ex/retempo.py`, Whisper local);
   - as imagens (Codex) e os prints;
-  - a `cena.js`, gerada da ficha por `r7ex/cena.py`: qual imagem em qual frase, painêÂ©is, contadores, CTA, cores.
+  - a `cena.js`, gerada da ficha por `arckhe-r7ex/cena.py`: qual imagem em qual frase, painêÂ©is, contadores, CTA, cores.
 - **Desenha em camadas, quadro a quadro:**
   1. fundo preto (o mapa 3D dos vêÂ­deos de clima fica tapado);
   2. a imagem da vez, com entrada suave e zoom leve;
@@ -154,7 +154,7 @@ O motor **nêÂ£o cria conteêÂºdo nem imagem**: ele **sincroniza e anima
   5. a legenda karaokêÂª;
   6. o CTA em pergunta e a pêÂ­lula do ARCKHÉ AI.
 - **Filma** a pêÂ¡gina a 30 quadros por segundo (`motor/render.mjs`, Chrome escondido na tela `:99`).
-- **Antes, acerta o ritmo** (`r7ex/ritmo.py` v2, D26 17/11/2026): a fala fica na velocidade natural do HeyGen (sem esticar,
+- **Antes, acerta o ritmo** (`arckhe-r7ex/ritmo.py` v2, D26 17/11/2026): a fala fica na velocidade natural do HeyGen (sem esticar,
   sem pausa congelada) e o vêÂ­deo segue 9 s depois da êÂºltima palavra, jêÂ¡ sem o rosto (o original fica em
   `avatar/avatar-heygen.mp4`; a decisêÂ£o em `avatar/ritmo.json`). Nesses 9 s o motor encena o comentêÂ¡rio: campo, texto
   digitando, "Publicar", comentêÂ¡rio publicado.
@@ -178,7 +178,7 @@ Em uma frase: **o Claude escreve, o Codex desenha, o HeyGen fala e o motor sincr
 | | O `retempo` (dividir o avatar nas falas) |
 | TambêÂ©m: a transcriêÂ§êÂ£o Whisper (cêÂ³pia do cardshorts) | |
 
-Tudo isso foi **copiado** para cêÂ¡ (nêÂ£o êÂ© link): `motor/`, `heygen/`, `r7ex/whisper.py`, `r7ex/retempo.py`,
+Tudo isso foi **copiado** para cêÂ¡ (nêÂ£o êÂ© link): `motor/`, `heygen/`, `arckhe-r7ex/whisper.py`, `arckhe-r7ex/retempo.py`,
 `assets/trilha.mp3`, `bin/enviar_bot_v3.mjs`, `fila/`.
 
 ## 6. Como usar
@@ -207,12 +207,12 @@ Passo a passo separado: `avatar`, `imagens`, `cena`, `render`, `revisar` (ver `p
 |---|---|
 | Cores, fonte, tamanho e posiêÂ§êÂ£o da faixa, painel, legenda, CTA | `motor/mapa.html` (CSS e desenho das camadas) |
 | PosiêÂ§êÂ£o e tamanho do rosto, moldura, nome | `motor/compor_avatar.sh` (`LAYOUT=canto`: 400x453 em x 640, y 1290) + `motor/meia_filtro.py` (meia tela 1080x960 em y 960 nos trechos de `avatar/meia.txt`) |
-| Quando o rosto fica em meia tela | `r7ex/cena.py` (parte 1 sempre; `avatar: meia` na parte) e `body.mt` em `motor/mapa.html` (o que sobe/some) ê¢â¬â D16 |
-| Onde a abertura desce, o cartêÂ£o do print, o brilho do print | `r7ex/pecas.py` (`abertura`, `print_card`) |
+| Quando o rosto fica em meia tela | `arckhe-r7ex/cena.py` (parte 1 sempre; `avatar: meia` na parte) e `body.mt` em `motor/mapa.html` (o que sobe/some) ê¢â¬â D16 |
+| Onde a abertura desce, o cartêÂ£o do print, o brilho do print | `arckhe-r7ex/pecas.py` (`abertura`, `print_card`) |
 | Estilo das imagens (paleta, robêÂ´, sem texto) | `ESTILO` em `r7ex.py` |
 | Cores das palavras na legenda | `cores:` na ficha (por reel) |
 | Trilha | `assets/trilha.mp3` |
-| Ritmo da fala, pausa antes da mêÂ¡xima, duraêÂ§êÂ£o do cartêÂ£o final | `r7ex/ritmo.py` (`ALVO_WPM`, `K_MAX`, `PAUSA`, `CAUDA`); `ritmo.pausa_antes` na ficha; `R7X_SEM_RITMO=1` desliga |
+| Ritmo da fala, pausa antes da mêÂ¡xima, duraêÂ§êÂ£o do cartêÂ£o final | `arckhe-r7ex/ritmo.py` (`ALVO_WPM`, `K_MAX`, `PAUSA`, `CAUDA`); `ritmo.pausa_antes` na ficha; `R7X_SEM_RITMO=1` desliga |
 | O gesto de comentar no cartêÂ£o final | `comenta()` em `motor/mapa.html`; texto em `cta.comentario` |
 
 ### Mudar a estrutura (quantas partes, o que cada uma tem)

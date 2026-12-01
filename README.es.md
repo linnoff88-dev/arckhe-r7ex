@@ -94,9 +94,9 @@ pero siempre son 7 partes (~30–37 s de habla + 9 s de tarjeta final desde el 2
 El motor **no crea contenido ni imágenes**: **sincroniza y anima**. Es una página web (`motor/mapa.html`) que se convierte en video.
 
 - **Recibe:**
-  - el avatar (HeyGen) y el tiempo de cada una de sus palabras (`r7ex/retempo.py`, Whisper local);
+  - el avatar (HeyGen) y el tiempo de cada una de sus palabras (`arckhe-r7ex/retempo.py`, Whisper local);
   - las imágenes (Codex) y las capturas;
-  - la `cena.js`, generada desde la ficha por `r7ex/cena.py`: qué imagen en qué frase, paneles, contadores, CTA, colores.
+  - la `cena.js`, generada desde la ficha por `arckhe-r7ex/cena.py`: qué imagen en qué frase, paneles, contadores, CTA, colores.
 - **Dibuja en capas, cuadro a cuadro:**
   1. fondo negro (el mapa 3D de los videos de clima queda tapado);
   2. la imagen del momento, con entrada suave y zoom leve;
@@ -125,7 +125,7 @@ En una frase: **Claude escribe, Codex dibuja, HeyGen habla y el motor sincroniza
 | | El `retempo` (dividir el avatar en las frases) |
 | También: la transcripción Whisper (copia de cardshorts) | |
 
-Todo esto fue **copiado** aquí (no es un link): `motor/`, `heygen/`, `r7ex/whisper.py`, `r7ex/retempo.py`,
+Todo esto fue **copiado** aquí (no es un link): `motor/`, `heygen/`, `arckhe-r7ex/whisper.py`, `arckhe-r7ex/retempo.py`,
 `assets/trilha.mp3`, `bin/enviar_bot_v3.mjs`, `fila/`.
 
 ## 6. Cómo usarlo
@@ -152,7 +152,7 @@ Paso a paso por separado: `avatar`, `imagens`, `cena`, `render`, `revisar` (ver 
 |---|---|
 | Colores, fuente, tamaño y posición de la franja, panel, subtítulo, CTA | `motor/mapa.html` (CSS y dibujo de las capas) |
 | Posición y tamaño del rostro, marco, nombre | `motor/compor_avatar.sh` (`LAYOUT=canto`: 400x453 en x 640, y 1290) |
-| Dónde baja la apertura, la tarjeta de la captura, el brillo de la captura | `r7ex/pecas.py` (`abertura`, `print_card`) |
+| Dónde baja la apertura, la tarjeta de la captura, el brillo de la captura | `arckhe-r7ex/pecas.py` (`abertura`, `print_card`) |
 | Estilo de las imágenes (paleta, robot, sin texto) | `ESTILO` en `r7ex.py` |
 | Colores de las palabras en el subtítulo | `cores:` en la ficha (por reel) |
 | Pista musical | `assets/trilha.mp3` |

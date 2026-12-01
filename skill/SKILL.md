@@ -37,7 +37,7 @@ Comando único: `python3 r7ex.py` (sem argumentos mostra a ajuda).
    `python3 r7ex.py enviar <pasta>` e `python3 r7ex.py fila <pasta>`. Dizer ao Nei "Terminei: …".
 
 ## Ritmo e fecho (28/10/2026)
-- D26 (17/11/2026): a montagem (`r7ex/ritmo.py` v2) NêO estica a fala nem congela o quadro: o avatar fala na velocidade
+- D26 (17/11/2026): a montagem (`arckhe-r7ex/ritmo.py` v2) NêO estica a fala nem congela o quadro: o avatar fala na velocidade
   natural do HeyGen; o rosto sai 0,5 s depois da última palavra e o cartêo do comentário fica 9 s (`cta.comentario`).
   Fecho em fila: ARCKHÉ AI na palavra → pergunta depois da última palavra → comentário ~2 s depois. O `revisar` reprova
   (`conferir_montagem`) avatar esticado, rosto parado ou pergunta por cima da fala.

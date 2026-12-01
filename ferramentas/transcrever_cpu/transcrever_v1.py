@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Transcriçêo em CPU para máquina sem GPU (VPS), no lugar do ARCKHÉvox/transcrever_v1.py.
 
-Mesmos argumentos que o r7ex/whisper.py passa:
+Mesmos argumentos que o arckhe-r7ex/whisper.py passa:
   python3 transcrever_v1.py --in a16.wav --outdir t --whisper-model large-v3 --src pt [--words]
 Grava <outdir>/transcript.json = {"segments": [{"start", "end", "text", "words": [{"word", "start", "end"}]}]}.
 

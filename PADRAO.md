@@ -43,7 +43,7 @@ eu vou tentar"), nunca confissêo de fracasso. O crítico (`producao/critico-pla
 900, mantendo objetivo do 620… temos que ser flexíveis com algo que nêo vai ser o fundamental").** Substitui o ritmo de 28/10:
 - fala com **objetivo de 620 caracteres**; passa até **900** com aviso. Fala natural vale mais que caber: nunca encurtar
   até virar frase telegráfica ("Cada agente lê tudo, fala, refaz." reprovou). Frase ligada, do jeito que o Nei fala;
-- a montagem (`r7ex/ritmo.py` v2) **nêo estica** a fala: o avatar fala na velocidade natural do HeyGen (~195 palavras/min).
+- a montagem (`arckhe-r7ex/ritmo.py` v2) **nêo estica** a fala: o avatar fala na velocidade natural do HeyGen (~195 palavras/min).
   Antes (28/10) esticava até 12% para ~182, e boca e gesto ficavam em câmera lenta;
 - **nenhum quadro congelado com o Nei na tela**: sem pausa inserida antes da máxima (o vêo natural fica; `ritmo.pausa_congelada:
   true` religa só se pedido) e o rosto sai 0,5 s depois da última palavra (o cartêo de 9 s segue sem ele);
@@ -224,7 +224,7 @@ de enxames: a ideia é boa, mas o custo é proibitivo, e nêo sei por que ainda 
 
 **Mudança de 20/10/2026 (D13, D14):**
 - **Produto citado = logo real.** Parte que fala de um produto/empresa usa `logos: [{id, nome}]` (1 ou 2 por tela): cartêo
-  com o logo real (pacote MIT lobe-icons em `~/.cache/r7ex/lobe-icons`, `ferramentas/logos.sh`), luz âmbar e o nome
+  com o logo real (pacote MIT lobe-icons em `~/.cache/arckhe-r7ex/lobe-icons`, `ferramentas/logos.sh`), luz âmbar e o nome
   grande. Com `imagem:` junto, o Codex faz só o fundo (centro vazio) e o logo é colado. Fora do produto, imagem sem logo.
   Um produto por parte; vários produtos = tela para cada um ou dois lado a lado, nunca três nomes num painel.
 - **Lista no alto, embaixo uma coisa só.** `lista: {k, itens: [[palavra, texto]], borda}` aparece sobre a imagem

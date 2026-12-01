@@ -94,9 +94,9 @@ but there are always 7 parts (~30–37 s of speech + 9 s of end card since 10/28
 The engine **does not create content or images**: it **syncs and animates**. It is a web page (`motor/mapa.html`) that turns into video.
 
 - **Receives:**
-  - the avatar (HeyGen) and the timing of each of its words (`r7ex/retempo.py`, local Whisper);
+  - the avatar (HeyGen) and the timing of each of its words (`arckhe-r7ex/retempo.py`, local Whisper);
   - the images (Codex) and the screenshots;
-  - `cena.js`, generated from the sheet by `r7ex/cena.py`: which image on which sentence, panels, counters, CTA, colors.
+  - `cena.js`, generated from the sheet by `arckhe-r7ex/cena.py`: which image on which sentence, panels, counters, CTA, colors.
 - **Draws in layers, frame by frame:**
   1. black background (the 3D map from the weather videos is covered);
   2. the current image, with a smooth entrance and light zoom;
@@ -125,7 +125,7 @@ In one sentence: **Claude writes, Codex draws, HeyGen speaks and the engine sync
 | | `retempo` (splitting the avatar into the speech lines) |
 | Also: the Whisper transcription (copy from cardshorts) | |
 
-All of this was **copied** here (not linked): `motor/`, `heygen/`, `r7ex/whisper.py`, `r7ex/retempo.py`,
+All of this was **copied** here (not linked): `motor/`, `heygen/`, `arckhe-r7ex/whisper.py`, `arckhe-r7ex/retempo.py`,
 `assets/trilha.mp3`, `bin/enviar_bot_v3.mjs`, `fila/`.
 
 ## 6. How to use
@@ -152,7 +152,7 @@ Separate steps: `avatar`, `imagens`, `cena`, `render`, `revisar` (see `python3 r
 |---|---|
 | Colors, font, size and position of the banner, panel, captions, CTA | `motor/mapa.html` (CSS and layer drawing) |
 | Position and size of the face, frame, name | `motor/compor_avatar.sh` (`LAYOUT=canto`: 400x453 at x 640, y 1290) |
-| Where the opening slides down, the screenshot card, the screenshot glow | `r7ex/pecas.py` (`abertura`, `print_card`) |
+| Where the opening slides down, the screenshot card, the screenshot glow | `arckhe-r7ex/pecas.py` (`abertura`, `print_card`) |
 | Image style (palette, robot, no text) | `ESTILO` in `r7ex.py` |
 | Word colors in the captions | `cores:` in the sheet (per reel) |
 | Music track | `assets/trilha.mp3` |

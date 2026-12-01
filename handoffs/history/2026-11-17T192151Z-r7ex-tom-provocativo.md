@@ -1,4 +1,4 @@
-# Handoff — 2026-11-17 — r7ex/rtex: nunca calmo (modelo + verificaçêo) e v2 do reel do enxame
+# Handoff — 2026-11-17 — arckhe-r7ex/rtex: nunca calmo (modelo + verificaçêo) e v2 do reel do enxame
 
 ## Projeto e escopo
 Raiz ~/projetos/r7ex (também ~/projetos/rtex e ~/projetos/ARCKHÉ-design). Nei reprovou o reel do enxame (calmo, sem a voz dele, abertura em meia tela pouco legível para gestor) e pediu: "nenhum vídeo tem que sair calmo; r7ex e rtex sêo provocativos, virais, com gancho de imagem e de narraçêo; ajusta a falha no modelo e na verificaçêo".
@@ -20,7 +20,7 @@ Ajustar modelo (PADRAO, prompts/bot-ficha.md, skill, regra comum chamada.md) e v
 
 ## Nêo fazer (restrições e travas)
 - Nêo tirar AR2vGZMOe9k do ar — dito pelo Nei em 17/11, só nesta conversa.
-- Commitar só por caminho explícito: árvore do r7ex tem arquivos de outros (edicoes/*/ficha.yaml, r7ex/retempo.py, .descartes/, .layout-meia-ok).
+- Commitar só por caminho explícito: árvore do r7ex tem arquivos de outros (edicoes/*/ficha.yaml, arckhe-r7ex/retempo.py, .descartes/, .layout-meia-ok).
 - Claude/Codex só pela assinatura; autor linnoff88-dev; nêo usar AskUserQuestion — ~/.claude/CLAUDE.md.
 - Versêo: minor carrega o patch (r7ex 1.8.7 → 1.9.7; rtex 1.7.2 → 1.8.2) — ~/.claude/CLAUDE.md.
 
@@ -55,7 +55,7 @@ Editar ARCKHÉ-design/regras/chamada.md e r7ex (PADRAO §1/§2.1/§3/§4, bot-fi
 - `edicoes/2026-11-17-enxame-quebra-empresa-lives4/ficha.yaml` — ficha do reel calmo (teste de regressêo).
 
 ## Perguntas-teste
-1. Qual é a tarefa atual e o critério de pronto? → ajustar modelo e verificaçêo do r7ex/rtex para nunca sair calmo; ficha calma reprova, v2 passa — fonte: FALHAS.md — chave: `calmo`
+1. Qual é a tarefa atual e o critério de pronto? → ajustar modelo e verificaçêo do arckhe-r7ex/rtex para nunca sair calmo; ficha calma reprova, v2 passa — fonte: FALHAS.md — chave: `calmo`
 2. Qual foi a última decisêo e por quê? → tela cheia + PiP opt-in pela ficha, para nêo mexer nos 12 da fila — fonte: só nesta conversa — chave: `opt-in`
 3. O que nêo pode mudar? → o reel AR2vGZMOe9k fica no ar — fonte: fila/fila.json + dito pelo Nei — chave: `AR2vGZMOe9k`
 4. O que está pela metade? → ediçêo de PADRAO, checar, crítico, revisor — fonte: FALHAS.md — chave: `critico`
@@ -206,10 +206,10 @@ Gravado por handoff-grava.py no momento do handoff. `--conferir` compara com o p
 - `edicoes/2026-10-19-prof2030-tecnico/capa/pedido.txt` · sha256:15ab87a73a47 · sujo
 - `edicoes/2026-10-19-prof2030-tecnico/falas.json` · sha256:bcae553cd712 · sujo
 - `edicoes/2026-10-19-prof2030-tecnico/ficha.yaml` · sha256:5477a69f5606 · sujo
-- `edicoes/2026-10-19-r7e-para-r7ex/capa/pedido.txt` · sha256:cd31f2f46baf · sujo
-- `edicoes/2026-10-19-r7e-para-r7ex/capa/prompts-imagegen.txt` · sha256:688494cb2298 · sujo
-- `edicoes/2026-10-19-r7e-para-r7ex/falas.json` · sha256:3211568604b1 · sujo
-- `edicoes/2026-10-19-r7e-para-r7ex/ficha.yaml` · sha256:8a73c21a12be · sujo
+- `edicoes/2026-10-19-r7e-para-arckhe-r7ex/capa/pedido.txt` · sha256:cd31f2f46baf · sujo
+- `edicoes/2026-10-19-r7e-para-arckhe-r7ex/capa/prompts-imagegen.txt` · sha256:688494cb2298 · sujo
+- `edicoes/2026-10-19-r7e-para-arckhe-r7ex/falas.json` · sha256:3211568604b1 · sujo
+- `edicoes/2026-10-19-r7e-para-arckhe-r7ex/ficha.yaml` · sha256:8a73c21a12be · sujo
 - `edicoes/2026-10-19-r7ex-divulga/capa/pedido.txt` · sha256:8b4c38fa4d2b · sujo
 - `edicoes/2026-10-19-r7ex-divulga/falas.json` · sha256:02d2f6f53c72 · sujo
 - `edicoes/2026-10-19-r7ex-divulga/ficha.yaml` · sha256:1140ab34f2dc · sujo

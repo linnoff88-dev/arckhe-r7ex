@@ -29,7 +29,7 @@ nada sensível (nenhum e-mail, token, IP, conta secundária).
    mesma empresa; 3 camadas: GitLab numa conta sem vínculo com token que nêo apaga, fotos datadas no disco, teste de restaurar;
    "Backup que você nunca testou nêo é backup."; "Guia completo em ARCKHÉ AI"; pergunta "Você vai proteger os seus hoje?";
    hashtags #github #git #backup #seguranca #programacao #ARCKHÉclub). Nada sensível, sem fonte.
-   `cd ~/projetos/metricool-linnoff88-dev && EXTRA="YouTube: <link>" ./publicar.sh ~/projetos/r7ex/edicoes/2026-11-05-protegendo-seus-repos/video.mp4 ~/projetos/r7ex/edicoes/2026-11-05-protegendo-seus-repos/metritds-texto.txt linnoff88-dev/r7ex`
+   `cd ~/projetos/metricool-linnoff88-dev && EXTRA="YouTube: <link>" ./publicar.sh ~/projetos/arckhe-r7ex/edicoes/2026-11-05-protegendo-seus-repos/video.mp4 ~/projetos/arckhe-r7ex/edicoes/2026-11-05-protegendo-seus-repos/metritds-texto.txt linnoff88-dev/r7ex`
    (vídeo < 60 s → IG + TikTok). Anotar em `metritds.txt`.
 4. **Telegram ARCKHÉ.DEV**: o link do tópico está em `~/projetos/wifi/longrun/2026-11-05-protegendo-seus-repos/canal.md`
    (procure "t.me" / "tópico"; o id é o último número do link). Responder DENTRO dele, sem criar tópico e sem MENU:
@@ -47,4 +47,4 @@ nada sensível (nenhum e-mail, token, IP, conta secundária).
 - Nêo gerar outro avatar (um por reel); nunca API do HeyGen para gerar; nunca trocar de plano no estúdio.
 - Canal só lives3 (+ metritds). Nunca lives1/lives7. Nêo mexer no portal. Nêo criar tópico no Telegram, nêo apagar nada.
 - Revisor reprovou / ediçêo `parado` → NêO publicar; avisar "Falhou: r7ex Protegendo seus repos — <motivo>" e gravar FALHOU.
-- Commits no r7ex (se houver): autor linnoff88-dev. Falha real corrigida → linha em `~/projetos/r7ex/FALHAS.md`.
+- Commits no r7ex (se houver): autor linnoff88-dev. Falha real corrigida → linha em `~/projetos/arckhe-r7ex/FALHAS.md`.

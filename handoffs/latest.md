@@ -16,6 +16,6 @@ Fora dos abertos: o /prime nêo lista. Gravar um handoff com o mesmo slug volta 
 
 ---
 
-Mais recente: `handoffs/history/2026-11-17T192151Z-r7ex-tom-provocativo.md` — 2026-11-17 — r7ex/rtex: nunca calmo (modelo + verificaçêo) e v2 do reel do enxame
+Mais recente: `handoffs/history/2026-11-17T192151Z-r7ex-tom-provocativo.md` — 2026-11-17 — arckhe-r7ex/rtex: nunca calmo (modelo + verificaçêo) e v2 do reel do enxame
 
 O conteúdo de cada trabalho fica no snapshot citado: abra o do assunto que for continuar (o /prime faz isso).

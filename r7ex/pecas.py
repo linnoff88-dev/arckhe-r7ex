@@ -115,7 +115,7 @@ def preto(saida):
 
 
 # ---- D13 (Nei, 20/10/2026): "quando se fala do produto, ele vira referência" — cartêo com o LOGO REAL do produto
-LOGOS = Path.home() / ".cache/r7ex/lobe-icons/dark"           # pacote MIT @lobehub/icons-static-png (ferramentas/logos.sh baixa)
+LOGOS = Path.home() / ".cache/arckhe-r7ex/lobe-icons/dark"           # pacote MIT @lobehub/icons-static-png (ferramentas/logos.sh baixa)
 FONTE_NOME = Path.home() / ".local/share/fonts/Montserrat-Black.ttf"
 
 
