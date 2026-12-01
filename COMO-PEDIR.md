@@ -34,4 +34,4 @@ Modelo de pedido em 1 linha:
 🎬 O QUE EU FAÇO DEPOIS
 plano (público, gancho com tipo e manchete, nota ≥ 8) → sua fala → avatar no estúdio → imagens do Codex (título dentro da abertura) → telejornal (painéis, contador, legenda karaokê) → reviso → te mando aqui → fila do canal (1 a cada 2 h)
 
-Repo: github.com/linnoff88-dev/r7ex (README explica tudo)
+Repo: github.com/linnoff88-dev/arckhe-r7ex (README explica tudo)

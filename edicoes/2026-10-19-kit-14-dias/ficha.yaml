@@ -7,7 +7,7 @@ plano:
   quer: "nêo entrar em pânico numa pane (dor) e ter a família tranquila com tudo contado (desejo)"
   gancho: "medo: pane de 14 dias; cálculo do kit — 2 pessoas × 14 dias × 2.000 kcal = 56.000 kcal; água 1,5–2 L/pessoa/dia"
   nota: 7
-  destino: "https://linnoff88-dev.github.io/arckhe-/guia/#kit (calculadora do kit, no ARCKHÉ AI, projetos)"
+  destino: "https://linnoff88-dev.github.io/arckhe-r7ex/guia/#kit (calculadora do kit, no ARCKHÉ AI, projetos)"
 
 marca: "ARCKHÉ · KIT DE 14 DIAS"
 selo: "ALERTA ARCKHÉ"
@@ -73,7 +73,7 @@ partes:
       itens: [[sábado, "📅 um sábado"], [pronta, "🏠 casa pronta"]]
   - etapa: comentario
     fala: "Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários."
-    print: {url: "https://linnoff88-dev.github.io/arckhe-/guia/#kit", selo: "calculadora do kit · ARCKHÉ AI"}
+    print: {url: "https://linnoff88-dev.github.io/arckhe-r7ex/guia/#kit", selo: "calculadora do kit · ARCKHÉ AI"}
 
 cta: {a: "SUA CASA AGUENTA QUANTOS DIAS? 👇", b: "ou me pede o link da calculadora nos comentários"}
 club: "o kit de 14 dias, passo a passo"

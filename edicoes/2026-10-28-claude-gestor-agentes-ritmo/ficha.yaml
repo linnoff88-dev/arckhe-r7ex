@@ -9,7 +9,7 @@ plano:
   quer: "fazer vários trabalhos andarem ao mesmo tempo sem virar babá da IA (desejo) e nêo ficar para trás de quem já faz (medo)"
   gancho: "novidade + provocaçêo: você ainda conversa com uma IA de cada vez? O Claude agora toca vários trabalhos ao mesmo tempo, até com o computador desligado"
   nota: 8
-  destino: "https://linnoff88-dev.github.io/arckhe-/ (curso aberto e grátis no ARCKHÉ AI)"
+  destino: "https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/ (curso aberto e grátis no ARCKHÉ AI)"
   fatos:
     - "docs claude-projects: 'A project is one ongoing conversation where Claude coordinates a stream of related work… starts a thread for each task. Each thread is usually a cloud session: Claude Code running in the cloud rather than on your machine' (beta pública Pro e Max)"
     - "docs claude-code-on-the-web / FATOS: sessões na nuvem continuam rodando depois que você fecha o app ou desliga o computador"
@@ -88,7 +88,7 @@ partes:
   - etapa: beneficio
     fala: "Você para de ser babá da IA e vira o chefe dela."
     prende: "a virada de identidade (babá → chefe) que dá status e alívio; prova real com a página da aula da sessêo gestora"
-    print: {url: "https://linnoff88-dev.github.io/arckhe-/aulas/sessao-gestora/", selo: "aula 4 · você no comando"}
+    print: {url: "https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/aulas/sessao-gestora/", selo: "aula 4 · você no comando"}
     painel:
       de: chefe
       k: "DE BABÁ A"
@@ -98,7 +98,7 @@ partes:
   - etapa: comentario
     fala: "E você, vai continuar no chat ou vai coordenar? Oito aulas grátis. Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários."
     prende: "pergunta que divide (coordenar × ficar no chat) puxa comentário; oferta concreta e sem custo"
-    print: {url: "https://linnoff88-dev.github.io/arckhe-/", selo: "8 aulas · aberto e grátis"}
+    print: {url: "https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/", selo: "8 aulas · aberto e grátis"}
 
 cta: {a: "VAI CONTINUAR NO CHAT OU VAI COORDENAR? 👇", b: "comenta EU VOU COORDENAR ou me pede o link"}
 club: "o curso Claude como gestor de agentes, 8 aulas grátis"
@@ -108,4 +108,4 @@ cores: {desligado: "#FACC15", vários: "#FACC15", trás: "#ff2a1f", chat: "#ff2a
 publicar:
   fila: lives7
   titulo: "O Claude virou gestor de agentes: vários trabalhos ao mesmo tempo #shorts"
-  contexto: "Short vertical do ARCKHÉ AI (Nei Maldaner) sobre a novidade do Claude: ele deixou de ser só um chat e passou a gerir várias sessões e agentes num lugar só. Claude Code: sessões em segundo plano (claude --bg) e a agent view (claude agents), uma tela que mostra quem terminou, quem travou e quem precisa de você, com aviso quando uma sessêo precisa de você. Projects (beta pública nos planos Pro e Max): uma conversa que coordena várias tarefas na nuvem, que continuam rodando com o computador desligado. As 3 peças: segundo plano, sessêo gestora, projetos na nuvem. De operador da IA a gestor dela. Curso Claude como gestor de agentes: 8 aulas, aberto e grátis em https://linnoff88-dev.github.io/arckhe-/ (no ARCKHÉ AI). Nêo citar nenhuma fonte externa nem chamar de 'Claude 2.0'. CTA: comente EU VOU COORDENAR para receber o link."
+  contexto: "Short vertical do ARCKHÉ AI (Nei Maldaner) sobre a novidade do Claude: ele deixou de ser só um chat e passou a gerir várias sessões e agentes num lugar só. Claude Code: sessões em segundo plano (claude --bg) e a agent view (claude agents), uma tela que mostra quem terminou, quem travou e quem precisa de você, com aviso quando uma sessêo precisa de você. Projects (beta pública nos planos Pro e Max): uma conversa que coordena várias tarefas na nuvem, que continuam rodando com o computador desligado. As 3 peças: segundo plano, sessêo gestora, projetos na nuvem. De operador da IA a gestor dela. Curso Claude como gestor de agentes: 8 aulas, aberto e grátis em https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/ (no ARCKHÉ AI). Nêo citar nenhuma fonte externa nem chamar de 'Claude 2.0'. CTA: comente EU VOU COORDENAR para receber o link."

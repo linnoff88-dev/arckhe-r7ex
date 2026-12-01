@@ -8,7 +8,7 @@ plano:
   quer: "nêo virar dependente de compensaçêo (dor) e ter lugar na mesa com a IA (desejo)"
   gancho: "medo com número: 71% dos americanos acham que a IA vai reduzir empregos em 2 anos (Pew, ago/2026)"
   nota: 8
-  destino: "https://linnoff88-dev.github.io/arckhe-/ (ARCKHÉ AI, formaçêo Profissional 2027, sem mensalidade)"
+  destino: "https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/ (ARCKHÉ AI, formaçêo Profissional 2027, sem mensalidade)"
 
 marca: "ARCKHÉ · BIG TECH VAI TE PAGAR?"
 selo: "ALERTA ARCKHÉ"
@@ -72,7 +72,7 @@ partes:
       itens: [[compensaçêo, "🙅 esperar compensaçêo"], [implementa, "🛠️ virar quem implementa"]]
   - etapa: comentario
     fala: "Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários."
-    print: {url: "https://linnoff88-dev.github.io/arckhe-/", selo: "formaçêo Profissional 2027 · ARCKHÉ AI"}
+    print: {url: "https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/", selo: "formaçêo Profissional 2027 · ARCKHÉ AI"}
 
 cta: {a: "VOCÊ QUER O TROCO OU A MESA? 👇", b: "ou me pede o link da formaçêo nos comentários"}
 club: "a formaçêo Profissional 2027, sem mensalidade"

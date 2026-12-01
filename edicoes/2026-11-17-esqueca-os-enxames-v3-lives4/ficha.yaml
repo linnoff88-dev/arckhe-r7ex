@@ -12,7 +12,7 @@ plano:
   quer: "nêo queimar dinheiro com uma moda (dor) e usar agentes onde dêo resultado (desejo)"
   gancho: "contrário, na voz do Nei: esqueça os enxames; prova com a Anthropic (sistema multiagente ~15× mais tokens que um chat)"
   nota: 9
-  destino: "https://linnoff88-dev.github.io/arckhe-/guia/"
+  destino: "https://linnoff88-dev.github.io/arckhe-r7ex/guia/"
   fatos:
     - "Opiniêo do Nei (17/11/2026): fala de enxames de agentes há cerca de um ano e considera o custo proibitivo; pedido acima."
     - "Anthropic, 'How we built our multi-agent research system' (jun/2025): 'multi-agent systems use about 15× more tokens
@@ -21,7 +21,7 @@ plano:
     - "Caso interno ARCKHÉ (lote-135, 15–16/11/2026): processo automático sem trava de cota recebeu 12.619 recusas por limite
       em cerca de 34 horas (um dia e meio). Arquivo: ~/projetos/enxame-com-conta/casos/lote-135.md."
     - "Kit grátis enxame-com-conta (Ficha da Conta): conta antes de rodar, compara com um agente só, teto de chamadas e
-      parada depois de falhas (trava.py). Guia: https://linnoff88-dev.github.io/arckhe-/guia/"
+      parada depois de falhas (trava.py). Guia: https://linnoff88-dev.github.io/arckhe-r7ex/guia/"
     - "A comparaçêo da reuniêo (dez pessoas lendo o mesmo relatório e cobrando por hora) é analogia, nêo dado: ilustra que
       cada agente relê o contexto e cobra por isso (Anthropic: o custo vem dos tokens de cada agente)."
 gancho:
@@ -134,7 +134,7 @@ partes:
     fala: "Toda semana tem kit novo, grátis, no ARCKHÉ ponto club. E na sua empresa, quem coordena os agentes?"
     prende: "pergunta de gestor que a pessoa responde com a própria empresa"
     print:
-      url: "https://linnoff88-dev.github.io/arckhe-/guia/"
+      url: "https://linnoff88-dev.github.io/arckhe-r7ex/guia/"
       selo: "FICHA DA CONTA · KIT GRÁTIS"
 
 cta:
@@ -161,4 +161,4 @@ publicar:
     reuniêo, todas lendo o mesmo relatório e cobrando por hora. A pergunta certa nêo é quantos agentes, e sim quem
     coordena, como se ligam e onde vale aplicar: um coordenador, poucos especialistas, teto de gasto e hora de parar.
     Caso real ARCKHÉ nov/2026: processo sem trava com mais de 12 mil recusas por limite em um dia e meio.
-    Kit grátis Ficha da Conta: https://linnoff88-dev.github.io/arckhe-/guia/"
+    Kit grátis Ficha da Conta: https://linnoff88-dev.github.io/arckhe-r7ex/guia/"

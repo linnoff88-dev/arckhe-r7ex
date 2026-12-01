@@ -8,7 +8,7 @@ plano:
   quer: "nêo ser feito de bobo pelo discurso (dor) e entender o jogo para ganhar com a IA (desejo)"
   gancho: "provocaçêo com número: US$ 16,8 bi no 3º trimestre + IPO previsto para novembro (CNBC, 18/10/2026)"
   nota: 8
-  destino: "https://linnoff88-dev.github.io/arckhe-/ (ARCKHÉ AI, formaçêo Profissional 2027, sem mensalidade)"
+  destino: "https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/ (ARCKHÉ AI, formaçêo Profissional 2027, sem mensalidade)"
 
 marca: "ARCKHÉ · BIG TECH VAI TE PAGAR?"
 selo: "ALERTA ARCKHÉ"
@@ -68,7 +68,7 @@ partes:
       itens: [[jogo, "♟️ entende o jogo"], [cheque, "🚫 nêo espera o cheque"], [cobra, "💰 cobra por isso"]]
   - etapa: comentario
     fala: "Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários."
-    print: {url: "https://linnoff88-dev.github.io/arckhe-/", selo: "formaçêo Profissional 2027 · ARCKHÉ AI"}
+    print: {url: "https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/", selo: "formaçêo Profissional 2027 · ARCKHÉ AI"}
 
 cta: {a: "É BONDADE OU É IMAGEM? 👇", b: "ou me pede o link da formaçêo nos comentários"}
 club: "a formaçêo Profissional 2027, sem mensalidade"

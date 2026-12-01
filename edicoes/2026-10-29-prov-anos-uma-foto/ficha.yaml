@@ -14,7 +14,7 @@ plano:
     partir de UMA foto RGB aérea de uma bancada bimanual ... Argon reconstrói malhas ... no MuJoCo ... exporta 4.500+ episódios ... Resultado: taxa de sucesso no robô físico de 56% para 75% e tempo de conclusêo
     de 35 s para 24 s'' (o VLA usado e o tamanho do teste nêo sêo informados — vai na linha de fonte)'
   - 'mesma fonte: ''4.500+ episódios com aleatorizaçêo de domínio'' — base de ''treina milhares de vezes'' na simulaçêo antes de fazer de verdade'
-  - 'guia robotica-real2sim (https://linnoff88-dev.github.io/arckhe-/guia/, conferido 28/10/2026): ''O gargalo da robótica sempre foi dado: gente de óculos de VR guiando o braço por horas. Aqui o dado
+  - 'guia robotica-real2sim (https://linnoff88-dev.github.io/arckhe-r7ex/guia/, conferido 28/10/2026): ''O gargalo da robótica sempre foi dado: gente de óculos de VR guiando o braço por horas. Aqui o dado
     sai da simulaçêo, e a simulaçêo sai de uma foto.'' — base do ''antes, alguém guiava o braço por horas'''
   - 'README robotica-real2sim: ''Precisa de Python, do MuJoCo (simulador gratuito)'' e ''serve para quem quer entender e testar robótica com IA sem ter robô'' — base de ''nêo precisa ter robô, dá pra começar
     no computador'''
@@ -170,6 +170,6 @@ publicar:
     olhando uma foto? Prova: o Google mostrou (Gemini 4 Argon for Robotics, 13/10/2026, https://developers.googleblog.com/en/gemini-4-argon-for-robotics/) uma única foto de uma bancada virando simulaçêo
     no MuJoCo; o robô treinou lá dentro (4.500+ episódios) e o acerto no robô físico subiu de 56% para 75%. Antes, alguém guiava o braço por horas. Virada: seja quem ensina o robô. Dá para começar sem robô
     e sem ser engenheiro, no computador, com simulador gratuito. 3 passos: a foto vira cópia da mesa, o robô treina milhares de vezes, e só depois faz de verdade. Máxima: ''Quem só faz, compete com ele.
-    Quem ensina, fica.'' Área Robot do ARCKHÉ, aberta e gratuita (simulaçêo Real2Sim + 7 cursos, entre eles Robótica do Zero ao Expert, 180 h): https://eventos.ARCKHÉ.pro/robot/ . Guia Real2Sim: https://linnoff88-dev.github.io/arckhe-/guia/
+    Quem ensina, fica.'' Área Robot do ARCKHÉ, aberta e gratuita (simulaçêo Real2Sim + 7 cursos, entre eles Robótica do Zero ao Expert, 180 h): https://eventos.ARCKHÉ.pro/robot/ . Guia Real2Sim: https://linnoff88-dev.github.io/arckhe-r7ex/guia/
     . Nêo afirmar que robôs já estêo tirando empregos; é uma pergunta. CTA: comente ''eu vou ensinar o robô'' ou peça o link.'
   so_v3: true

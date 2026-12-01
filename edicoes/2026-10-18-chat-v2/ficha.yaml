@@ -5,10 +5,10 @@ plano:
   quer: sair na frente do colega fazendo o agente produzir
   gancho: 'provocaçêo: você ainda copia e cola?'
   nota: 8
-  destino: https://linnoff88-dev.github.io/arckhe-/
+  destino: https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/
 marca: ARCKHÉ · DO CHAT AO AGENTE
 selo: EVENTOS ARCKHÉ
-fonte: '<b>https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72</b> · imagens: ilustraçêo · print da página'
+fonte: '<b>https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-do-chat-ao-agente-v72</b> · imagens: ilustraçêo · print da página'
 abertura:
   branco: VOCÊ AINDA COPIA E COLA?
   destaque: 'SAI NA FRENTE: DO CHAT AO AGENTE'
@@ -71,8 +71,8 @@ partes:
 - etapa: descoberta
   fala: Por isso eu criei o curso Do chat ao agente, um passo a passo do zero.
   print:
-    url: https://linnoff88-dev.github.io/arckhe-/
-    selo: https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72
+    url: https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/
+    selo: https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-do-chat-ao-agente-v72
   painel:
     k: DO CHAT AO AGENTE
     itens:

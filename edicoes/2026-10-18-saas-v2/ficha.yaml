@@ -5,7 +5,7 @@ plano:
   quer: nêo apostar no formato que está morrendo
   gancho: 'medo: o SaaS está morrendo e tem gente apostando tudo nele'
   nota: 8
-  destino: https://linnoff88-dev.github.io/arckhe-/
+  destino: https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/
 marca: ARCKHÉ · O FIM DO SAAS
 selo: ALERTA ARCKHÉ
 fonte: '<b>opiniêo do Nei Maldaner</b> · formaçêo Profissional 2030 no ARCKHÉ AI · imagens: ilustraçêo'
@@ -83,8 +83,8 @@ partes:
 - etapa: beneficio
   fala: Eu criei a formaçêo Profissional dois mil e trinta pra isso, e ela está de graça.
   print:
-    url: https://linnoff88-dev.github.io/arckhe-/
-    selo: https://linnoff88-dev.github.io/arckhe-prof2030
+    url: https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/
+    selo: https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-prof2030
   painel:
     k: PROFISSIONAL 2030
     borda: vd

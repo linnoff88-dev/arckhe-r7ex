@@ -10,7 +10,7 @@ plano:
   quer: "nêo ser a próxima vítima (medo) e saber em minutos o que fazer (desejo)"
   gancho: "medo + fato: 'os hackers vêo atacar todo mundo daqui pra frente' — e já está acontecendo esta semana (PHP2Shell em 7 de cada 10 sites; OpenCode invadido)"
   nota: 8
-  destino: "https://linnoff88-dev.github.io/arckhe-/guia/"
+  destino: "https://linnoff88-dev.github.io/arckhe-r7ex/guia/"
   fatos:
     - 'PHP2Shell (CVE-2026-109618/109619), divulgada 21/10/2026: atinge todo PHP que serve páginas desde a 5.4; PHP roda por baixo de 70–80% dos sites (estimativa da imprensa)'
     - 'Cloudflare viu ataques às 07:43 UTC de 21/10, antes da correçêo sair às 14:00 UTC'
@@ -103,7 +103,7 @@ partes:
   - etapa: beneficio
     fala: "Eu dou essas dicas nas lives e no ARCKHÉ ponto club, com um guia que acha o que está exposto."
     prende: "autoridade e prova: nêo é susto de ocasiêo, há um guia pronto que faz o trabalho por você"
-    print: {url: "https://linnoff88-dev.github.io/arckhe-/guia/", selo: "guia blinda-site"}
+    print: {url: "https://linnoff88-dev.github.io/arckhe-r7ex/guia/", selo: "guia blinda-site"}
     painel:
       k: "GUIA NO ARCKHÉ AI"
       titulo: "ACHA E CORRIGE"

@@ -7,7 +7,7 @@ plano:
   quer: Escolher onde seus textos sêo processados sem confundir liberdade de resposta com privacidade
   gancho: O modelo pode aceitar pedidos sem garantir que os dados fiquem no seu computador
   nota: 9
-  destino: https://linnoff88-dev.github.io/arckhe-/guia/
+  destino: https://linnoff88-dev.github.io/arckhe-r7ex/guia/
   fatos:
   - Privacidade é onde os dados sêo processados e quem tem acesso; menos recusas é comportamento do modelo. Nêo
     há implicaçêo automática entre as duas coisas. Código e guias dos dois kits ARCKHÉ, README.md e docs/CONTRATO.md.
@@ -15,9 +15,9 @@ plano:
     locais: ia-privada-pronta/verificacao/prova-real-linux.json e ia-sem-censura-pronta/verificacao/prova-real-linux.json.
     Modelos descarregados após teste.'
   - IA privada pronta usa Llama3.2; preparaçêo baixa pesos com internet e conversa depois é local. Guia gratuito
-    e código executável em https://linnoff88-dev.github.io/arckhe-/guia/.
+    e código executável em https://linnoff88-dev.github.io/arckhe-r7ex/guia/.
   - IA sem censura pronta usa Huihui Qwen3.8-abliterated27B voltado a menos recusas. Nêo mede nem garante ausência
-    de recusas. Guia https://linnoff88-dev.github.io/arckhe-/guia/.
+    de recusas. Guia https://linnoff88-dev.github.io/arckhe-r7ex/guia/.
   - Os dois kits oferecem preparar/conversar/encerrar. Requerem Python e Ollama; versêo maior exige mais memória.
     Nêo sêo chat em navegador nem implantaçêo de nuvem testada.
   - No teste do documento Llama respondeu600, gabarito1000; Qwen acertou esse caso. Processamento local nêo garante
@@ -54,7 +54,7 @@ partes:
   fala: Nos testes, o kit IA privada pronta respondeu sem internet. A privacidade depende de onde o modelo roda.
   prende: Prova de funcionamento e nome da soluçêo imediatamente, sem promessa de privacidade automática.
   print:
-    url: https://linnoff88-dev.github.io/arckhe-/guia/#prova
+    url: https://linnoff88-dev.github.io/arckhe-r7ex/guia/#prova
     selo: PROVA REAL · LINUX
   painel:
     de: testes
@@ -86,7 +86,7 @@ partes:
   fala: Baixe o modelo uma vez e siga o guia para conversar no seu computador.
   prende: A pessoa enxerga o primeiro passo e um destino acessível, sem promessa de instalaçêo sem requisitos.
   print:
-    url: https://linnoff88-dev.github.io/arckhe-/guia/#guia
+    url: https://linnoff88-dev.github.io/arckhe-r7ex/guia/#guia
     selo: GUIA GRATUITO
   painel:
     de: conversar
@@ -124,7 +124,7 @@ partes:
   fala: Toda semana tem kit novo, grátis, no ARCKHÉ ponto club. Que texto você manteria só no seu computador?
   prende: Pertencimento e pergunta da vida real sobre algo que a pessoa gostaria de proteger.
   print:
-    url: https://linnoff88-dev.github.io/arckhe-/guia/
+    url: https://linnoff88-dev.github.io/arckhe-r7ex/guia/
     selo: KIT IA PRIVADA PRONTA
 cta:
   de: Que
@@ -144,5 +144,5 @@ publicar:
   contexto: 'R7EX ARCKHÉ: IA privada pronta e IA sem censura pronta sêo dois kits gratuitos e executáveis. Privacidade
     trata do processamento e acesso aos textos; menos recusas é comportamento do modelo. Ambos testados localmente
     no Linux com rede isolada, modelos descarregados depois. Sem promessa de ausência universal de recusas nem de
-    acerto. Guias: https://linnoff88-dev.github.io/arckhe-/guia/ e https://linnoff88-dev.github.io/arckhe-/guia/.
+    acerto. Guias: https://linnoff88-dev.github.io/arckhe-r7ex/guia/ e https://linnoff88-dev.github.io/arckhe-r7ex/guia/.
     Publicaçêo explicitamente pedida no lives4 pelo Nei em16/11/2026.'

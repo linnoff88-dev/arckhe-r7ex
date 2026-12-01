@@ -7,7 +7,7 @@ plano:
   quer: "nêo ficar sem resposta num apagêo (dor) e ter uma IA só sua, no próprio computador (desejo)"
   gancho: "novidade: Wikipedia pt sem fotos ~9 GB (Kiwix, ediçêo 2026) + modelo llama3.2:3b ~2 GB = ~11 GB, roda sem internet"
   nota: 7
-  destino: "https://linnoff88-dev.github.io/arckhe-/guia/#guia (IA e Wikipédia offline, no ARCKHÉ AI, projetos)"
+  destino: "https://linnoff88-dev.github.io/arckhe-r7ex/guia/#guia (IA e Wikipédia offline, no ARCKHÉ AI, projetos)"
 
 marca: "ARCKHÉ · IA SEM INTERNET"
 selo: "ALERTA ARCKHÉ"
@@ -72,7 +72,7 @@ partes:
       itens: [[uma, "1️⃣ instala uma vez"], [sinal, "📵 funciona sem sinal"]]
   - etapa: comentario
     fala: "Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários."
-    print: {url: "https://linnoff88-dev.github.io/arckhe-/guia/#guia", selo: "IA offline · ARCKHÉ AI"}
+    print: {url: "https://linnoff88-dev.github.io/arckhe-r7ex/guia/#guia", selo: "IA offline · ARCKHÉ AI"}
 
 cta: {a: "SE A INTERNET CAIR, VOCÊ FICA SEM IA? 👇", b: "ou me pede o link do passo a passo nos comentários"}
 club: "a IA e a Wikipédia sem internet, passo a passo"

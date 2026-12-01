@@ -17,9 +17,9 @@ ns = {"__file__": str(R7 / "ev-lote-1018.py")}
 exec(compile(src.replace("RAW = Path(sys.argv[1])", "RAW = None").replace("import ev_util  # noqa: E402", ""), "lote", "exec"), ns)
 LOTE, COMUM = ns["R"], ns["COMUM"]
 
-URL = {"prof2027-c.png": "https://linnoff88-dev.github.io/arckhe-/", "prof2030-c.png": "https://linnoff88-dev.github.io/arckhe-/",
-       "chat72-c.png": "https://linnoff88-dev.github.io/arckhe-/", "emp27-c.png": "https://linnoff88-dev.github.io/arckhe-/landing.html",
-       "diga-c.png": "https://linnoff88-dev.github.io/arckhe-/guia/", "const-c.png": "https://linnoff88-dev.github.io/arckhe-/landing.html",
+URL = {"prof2027-c.png": "https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/", "prof2030-c.png": "https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/",
+       "chat72-c.png": "https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/", "emp27-c.png": "https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/landing.html",
+       "diga-c.png": "https://linnoff88-dev.github.io/arckhe-r7ex/guia/", "const-c.png": "https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/landing.html",
        "club-c.png": "https://ARCKHÉ AI"}
 PLANO = {
     "ferramentas": ("quem vive testando ferramenta nova de IA e sente que está ficando para trás", "parar de correr atrás de app e aprender a pedir", "provocaçêo: quem caça app é superficial; tudo está no GitHub", 8),

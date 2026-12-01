@@ -12,7 +12,7 @@ plano:
   quer: "ficar sabendo o que mudou antes dos outros (novidade/medo de ficar para trás) e fazer a IA trabalhar do jeito dele (desejo)"
   gancho: "novidade com número + curiosidade: 5 coisas de IA deste mês que quase ninguém percebeu, uma delas um carro com propulsores testado num campo da SpaceX (Tesla Roadster, 15/10/2026)"
   nota: 8
-  destino: "https://linnoff88-dev.github.io/arckhe-/ (curso Claude como gestor de agentes, aberto e gratuito no ARCKHÉ AI)"
+  destino: "https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/ (curso Claude como gestor de agentes, aberto e gratuito no ARCKHÉ AI)"
   fatos:
     - "Agent Skills do Claude: um agente só com uma pasta por tarefa (processo, modelos, checklist) — documentaçêo de Agent Skills da Anthropic; é como o Nei trabalha (r7ex, explicavideos)"
     - "Agent Skills: a pasta é texto (um SKILL.md com instruções, modelos e checklist em linguagem comum), nêo precisa de código — documentaçêo de Agent Skills da Anthropic"
@@ -110,7 +110,7 @@ partes:
   - etapa: comentario
     fala: "Qual das quatro você vai testar primeiro? Comenta o número. Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários."
     prende: "pergunta fácil de responder (um número) puxa comentário; oferta concreta e aberta"
-    print: {url: "https://linnoff88-dev.github.io/arckhe-/", selo: "8 aulas · aberto e gratuito"}
+    print: {url: "https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/", selo: "8 aulas · aberto e gratuito"}
 
 cta: {de: primeiro, a: "QUAL DAS 4 FERRAMENTAS VOCÊ VAI TESTAR PRIMEIRO? 👇", b: "comenta o número ou me pede o link", comentario: "EU VOU USAR A 1 📁"}
 club: "o curso Claude como gestor de agentes, 8 aulas"
@@ -121,4 +121,4 @@ cores: {"5": "#FACC15", percebeu: "#FACC15", propulsores: "#FACC15", SpaceX: "#F
 publicar:
   fila: lives11
   titulo: "5 coisas de IA deste mês que quase ninguém percebeu #shorts"
-  contexto: "Short vertical do ARCKHÉ AI (Nei Maldaner), canal ARCKHÉ Futuros: 5 coisas de IA de outubro de 2026 que quase ninguém percebeu. 1) Um agente só com uma pasta por tarefa (a lógica das Agent Skills do Claude): quando a IA errar, nêo corrija no chat, corrija a pasta. 2) ponytail, plugin aberto no GitHub (~179 mil estrelas) que faz a IA escrever menos código e reaproveitar o que já existe. 3) Understand Anything, plugin grátis para Claude Code que desenha o mapa do seu sistema (explicaçêo em inglês; a primeira leitura gasta token). 4) ECC (Everything Claude Code), um setup pronto com time de agentes, skills e memória, que venceu um hackathon. 5) O novo Tesla Roadster com propulsores, apresentado em 15/10/2026 num campo de testes da SpaceX — por enquanto só na demonstraçêo. Curso Claude como gestor de agentes, 8 aulas, aberto e gratuito: https://linnoff88-dev.github.io/arckhe-/ (ARCKHÉ AI). Nêo citar nenhum criador nem perfil de onde as ideias vieram; nêo inventar números além das estrelas do GitHub. CTA: comente qual das 4 ferramentas você vai usar primeiro (o número) ou peça o link."
+  contexto: "Short vertical do ARCKHÉ AI (Nei Maldaner), canal ARCKHÉ Futuros: 5 coisas de IA de outubro de 2026 que quase ninguém percebeu. 1) Um agente só com uma pasta por tarefa (a lógica das Agent Skills do Claude): quando a IA errar, nêo corrija no chat, corrija a pasta. 2) ponytail, plugin aberto no GitHub (~179 mil estrelas) que faz a IA escrever menos código e reaproveitar o que já existe. 3) Understand Anything, plugin grátis para Claude Code que desenha o mapa do seu sistema (explicaçêo em inglês; a primeira leitura gasta token). 4) ECC (Everything Claude Code), um setup pronto com time de agentes, skills e memória, que venceu um hackathon. 5) O novo Tesla Roadster com propulsores, apresentado em 15/10/2026 num campo de testes da SpaceX — por enquanto só na demonstraçêo. Curso Claude como gestor de agentes, 8 aulas, aberto e gratuito: https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/ (ARCKHÉ AI). Nêo citar nenhum criador nem perfil de onde as ideias vieram; nêo inventar números além das estrelas do GitHub. CTA: comente qual das 4 ferramentas você vai usar primeiro (o número) ou peça o link."

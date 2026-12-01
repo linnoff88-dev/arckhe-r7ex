@@ -7,7 +7,7 @@ plano:
   quer: "nêo sentir cada avanço da IA como ameaça pessoal (dor) e atravessar a mudança firme (desejo)"
   gancho: "provocaçêo: Dario Amodei (Anthropic), Machines of Loving Grace, 2024 — 50 a 100 anos de progresso da biologia em 5 a 10 anos"
   nota: 7
-  destino: "https://linnoff88-dev.github.io/arckhe-/guia/#plano (plano de 90 dias, semanas 9–13, no ARCKHÉ AI, projetos)"
+  destino: "https://linnoff88-dev.github.io/arckhe-r7ex/guia/#plano (plano de 90 dias, semanas 9–13, no ARCKHÉ AI, projetos)"
 
 marca: "ARCKHÉ · QUEM É VOCÊ SEM CARGO"
 selo: "ALERTA ARCKHÉ"
@@ -71,7 +71,7 @@ partes:
       itens: [[Cargo, "🔴 cargo: a IA troca"], [Caráter, "🟢 caráter: fica"]]
   - etapa: comentario
     fala: "Tá tudo no ARCKHÉ ponto club. Ou me pede o link aqui nos comentários."
-    print: {url: "https://linnoff88-dev.github.io/arckhe-/guia/#plano", selo: "plano de 90 dias · ARCKHÉ AI"}
+    print: {url: "https://linnoff88-dev.github.io/arckhe-r7ex/guia/#plano", selo: "plano de 90 dias · ARCKHÉ AI"}
 
 cta: {a: "QUEM É VOCÊ SEM O SEU CARGO? 👇", b: "ou me pede o link do plano nos comentários"}
 club: "o plano de 90 dias, semana a semana"

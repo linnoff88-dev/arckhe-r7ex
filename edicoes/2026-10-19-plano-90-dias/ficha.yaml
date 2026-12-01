@@ -9,7 +9,7 @@ plano:
   gancho: "medo: Stanford Digital Economy Lab (Canaries in the Coal Mine) — o emprego de 22–25 anos nas funções mais expostas à IA está ~19% abaixo do que estaria se acompanhasse as menos expostas; o gap cresceu a cada versêo do estudo: 13% → 15% → 19% (ago/2026)"
   nota: 8
   pedido: "Texto do Nei (21/10/2026), fixo: 1) o emprego dos jovens só cai, Stanford mediu 3 vezes e só piora, com gráfico caindo de impacto; 2) se o seu salário parar amanhê, como você sobrevive?; 3) o que é teu que é valioso?; 4) sem largar o emprego, você consegue construir e mostrar isso em 2 semanas; 5) mostre para 5 pessoas com um preço e publique 2 vezes por semana; 6) o algoritmo muda, a lista fica; 7) comenta: eu consigo, eu faço, eu vou tentar."
-  destino: "https://linnoff88-dev.github.io/arckhe-/guia/#plano (plano de 90 dias, no ARCKHÉ AI, projetos)"
+  destino: "https://linnoff88-dev.github.io/arckhe-r7ex/guia/#plano (plano de 90 dias, no ARCKHÉ AI, projetos)"
   fatos:
     - fato: "Stanford mediu 3 vezes (3 versões do estudo) e o gap subiu: 13% → 15% → 19% abaixo, emprego de 22 a 25 anos nas funções mais expostas à IA"
       trecho: "o Stanford Digital Economy Lab (\"Canaries in the Coal Mine\", atualizaçêo de agosto de 2026) mediu que o emprego de pessoas de 22 a 25 anos nas funções mais expostas à IA está cerca de 19% abaixo de onde estaria se tivesse acompanhado as funções menos expostas. É um gap acumulado, que cresceu entre as versões do estudo (13% → 15% → 19%)"
@@ -96,7 +96,7 @@ partes:
   - etapa: comentario
     fala: "E aí, você topa? Comenta: eu consigo, eu faço, ou eu vou tentar. Tá tudo no ARCKHÉ ponto club, ou me pede o link."
     prende: "compromisso positivo de uma frase, que a pessoa tem orgulho de escrever; puxa comentário e conversa"
-    print: {url: "https://linnoff88-dev.github.io/arckhe-/guia/", selo: "plano de 90 dias · ARCKHÉ AI"}
+    print: {url: "https://linnoff88-dev.github.io/arckhe-r7ex/guia/", selo: "plano de 90 dias · ARCKHÉ AI"}
 
 cta: {a: "VOCÊ TOPA? COMENTA: EU CONSIGO, EU FAÇO OU EU VOU TENTAR 👇", b: "ou me pede o link do plano nos comentários"}
 club: "o plano de 90 dias, semana a semana"

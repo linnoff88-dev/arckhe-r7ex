@@ -88,7 +88,7 @@ ESTILO = ("Estilo foto cARCKHÉtográfica realista de impacto, como pôster de f
           "na metade de CIMA do quadro, numa AÇêO ou estado dramático (quebrando, acendendo, se abrindo, sendo puxado); "
           "luz dramática: foco de luz forte de cima ou contraluz com recorte brilhante na borda, sombras profundas, contraste alto. "
           "A luz do assunto pode ser amarela (#FACC15) ou, só se houver perigo, vermelha (#ff2a1f); o resto da cena é fundo "
-          "liso e escuro (preto #0c0c10), sem outros objetos — a metade de baixo escura e vazia. Sem objetos espalhados, sem "
+          "liso e escuro (preto #0a0a14), sem outros objetos — a metade de baixo escura e vazia. Sem objetos espalhados, sem "
           "pilhas, sem chuva de partículas ou papéis, sem hologramas. "
           "Sem logotipo de empresa (o logo real do produto é colado depois, nunca desenhado — D13), sem marca d'água, sem pessoas reconhecíveis (rostos de lado, na sombra ou de costas). "
           "Robô, quando houver: humanoide industrial estilo Tesla Optimus, com visor preto na frente, nunca fofo ou cartoon. "

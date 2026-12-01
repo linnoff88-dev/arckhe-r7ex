@@ -5,7 +5,7 @@ plano:
   quer: chefiar uma equipe com agentes sem medo
   gancho: 'novidade: seu novo funcionário nêo é gente'
   nota: 8
-  destino: https://linnoff88-dev.github.io/arckhe-/guia/
+  destino: https://linnoff88-dev.github.io/arckhe-r7ex/guia/
 marca: ARCKHÉ · O NOVO GESTOR
 selo: GESTêO ARCKHÉ
 fonte: '<b>guia Diga o que importa</b> (grátis) · curso Constituiçêo dos Agentes · ARCKHÉ AI · imagens: ilustraçêo'
@@ -74,8 +74,8 @@ partes:
 - etapa: descoberta
   fala: 'Comece pela regra cinco, quatro, três: cinco perguntas, quatro níveis de autonomia e três casos de teste.'
   print:
-    url: https://linnoff88-dev.github.io/arckhe-/guia/
-    selo: https://linnoff88-dev.github.io/arckhe-diga-o-que-importa
+    url: https://linnoff88-dev.github.io/arckhe-r7ex/guia/
+    selo: https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-diga-o-que-importa
   painel:
     k: REGRA 5-4-3
     itens:
@@ -88,8 +88,8 @@ partes:
 - etapa: beneficio
   fala: 'Depois escreva a constituiçêo do seu agente: o que ele faz, o que nunca faz e quando chama você.'
   print:
-    url: https://linnoff88-dev.github.io/arckhe-/landing.html
-    selo: https://linnoff88-dev.github.io/arckhe-constituicao-agentes-v62
+    url: https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-/landing.html
+    selo: https://linnoff88-dev.github.io/arckhe-r7ex/arckhe-constituicao-agentes-v62
   painel:
     k: A CONSTITUIÇêO DO AGENTE
     borda: vd

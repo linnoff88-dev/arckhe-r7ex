@@ -1,6 +1,6 @@
 # r7ex — ARCKHÉ's viral reel
 
-[![r7ex — ARCKHÉ's viral reel](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![r7ex — ARCKHÉ's viral reel](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-r7ex/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,14 +12,14 @@ r7ex is ARCKHÉ's production line for vertical (9:16) reels. You hand it a stron
 
 Made with r7ex itself (10/19/2026, in Portuguese):
 
-- [Reel 1 — "My reels got zero views, 4 batches until it worked"](https://linnoff88-dev.github.io/arckhe-/guia/assets/videos/r7ex-divulga.mp4)
-- [Reel 2 — "The 7-step reel got old, now there is r7ex"](https://linnoff88-dev.github.io/arckhe-/guia/assets/videos/r7e-para-r7ex.mp4)
+- [Reel 1 — "My reels got zero views, 4 batches until it worked"](https://linnoff88-dev.github.io/arckhe-r7ex/guia/assets/videos/r7ex-divulga.mp4)
+- [Reel 2 — "The 7-step reel got old, now there is r7ex"](https://linnoff88-dev.github.io/arckhe-r7ex/guia/assets/videos/r7e-para-r7ex.mp4)
 
 They also play in the guide, Examples section.
 
 ## 📖 Usage guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-r7ex/guia/en/**
 
 ---
 

@@ -8,7 +8,7 @@ plano:
   quer: "usar o poder de vários agentes sem ver a conta explodir (dor) e saber quando vale a pena (desejo)"
   gancho: "estatística com fonte: a própria Anthropic mediu que sistema multiagente gasta cerca de 15 vezes mais tokens que um chat"
   nota: 9
-  destino: "https://linnoff88-dev.github.io/arckhe-/guia/"
+  destino: "https://linnoff88-dev.github.io/arckhe-r7ex/guia/"
   fatos:
     - "Anthropic, 'How we built our multi-agent research system' (jun/2025): 'agents typically use about 4× more tokens
       than chat interactions, and multi-agent systems use about 15× more tokens than chats'."
@@ -19,7 +19,7 @@ plano:
     - "Caso interno ARCKHÉ (lote-135, 15–16/11/2026): um processo automático solto chamava a IA sem trava de cota e
       recebeu 12.619 recusas por limite em cerca de 34 horas (~400 por hora), sem parar no primeiro erro; a revisêo
       ficou parada nesse tempo. Corrigido em 17/11/2026 com trava de cota."
-    - "Kit gratuito enxame-antigravity (guia em https://linnoff88-dev.github.io/arckhe-/guia/): Ficha do Enxame com
+    - "Kit gratuito enxame-antigravity (guia em https://linnoff88-dev.github.io/arckhe-r7ex/guia/): Ficha do Enxame com
       dono por pedaço, quem confere, limite de workers, parar quando a cota acabar e nada de laço sem supervisêo."
 gancho:
   tipo: estatistica
@@ -108,7 +108,7 @@ partes:
     fala: "Um processo nosso sem trava bateu no limite doze mil vezes. Por isso a ficha tem limite e hora de parar."
     prende: "dá nome ao método e prova com um caso real da casa, sem vergonha de mostrar o erro"
     print:
-      url: "https://linnoff88-dev.github.io/arckhe-/guia/"
+      url: "https://linnoff88-dev.github.io/arckhe-r7ex/guia/"
       selo: "FICHA DO ENXAME · KIT GRÁTIS"
     painel:
       de: "12"
@@ -129,7 +129,7 @@ partes:
     fala: "Toda semana tem kit novo, grátis, no ARCKHÉ ponto club. Vai montar o enxame ou medir primeiro?"
     prende: "pertencimento + pergunta que a pessoa responde com a própria experiência; quem nunca mediu se reconhece"
     print:
-      url: "https://linnoff88-dev.github.io/arckhe-/guia/"
+      url: "https://linnoff88-dev.github.io/arckhe-r7ex/guia/"
       selo: "KIT ENXAME · GRÁTIS"
 
 ritmo:
@@ -158,5 +158,5 @@ publicar:
     compensam quando o valor da tarefa paga o custo (How we built our multi-agent research system, jun/2025). O
     dinheiro some em contexto repetido, conversa entre agentes e retrabalho. Regra: enxame sob demanda — um agente
     primeiro, mais agentes só quando a tarefa pede, cada um com limite. Método: Ficha do Enxame, kit grátis em
-    https://linnoff88-dev.github.io/arckhe-/guia/. Caso real ARCKHÉ nov/2026: processo sem trava de cota com mais
+    https://linnoff88-dev.github.io/arckhe-r7ex/guia/. Caso real ARCKHÉ nov/2026: processo sem trava de cota com mais
     de 12 mil recusas por limite em ~34 h. Publicaçêo pedida pelo Nei no lives4 em 17/11/2026."
