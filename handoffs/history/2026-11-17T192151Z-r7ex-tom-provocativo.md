@@ -9,7 +9,7 @@ Ajustar modelo (PADRAO, prompts/bot-ficha.md, skill, regra comum chamada.md) e v
 ## Estado aceito
 - [confirmed] Reel v1 publicado no lives4 — evidência: arquivo: fila/fila.json (video_id AR2vGZMOe9k, 2026-11-17T09:01). Nei: nêo tirar do ar.
 - [confirmed] Linha da falha no topo de `FALHAS.md` (nêo commitada).
-- [confirmed] Kit enxame-com-conta v1.0.1 + guia PT/EN/ES + portal publicados — evidência: commits portal deef65b, ARCKHÉbuscas 3567df0, ARCKHÉpro-mono 7e49538.
+- [confirmed] Kit enxame-com-conta v1.0.1 + guia PT/EN/ES + portal publicados — evidência: commits portal deef65b, ARCKHÉbuscas 3567df0, ARCKHÉ AI-mono 7e49538.
 
 ## Proposto / tentado, nêo confirmado
 - [unverified] Plano das mudanças (do advisor): campo `plano.posicao` (opiniêo do Nei em 1ª pessoa) obriga gancho contrario/provocacao/acusacao e 1ª frase afirmativa; `abertura.layout: cheia` opt-in (parte 1 em PiP, prompt de capa em tela cheia, ligado à mesma flag); crítico com pressêo + leigo entende o quadro 0 em 1 s; revisor aceita PiP na parte 1 quando a ficha pede.

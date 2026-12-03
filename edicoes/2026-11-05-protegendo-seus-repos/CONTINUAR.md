@@ -28,7 +28,7 @@ nada sensível (nenhum e-mail, token, IP, conta secundária).
    (1ª linha = gancho "O GitHub bloqueou sua conta. Você perdeu tudo?"; linhas curtas: outra conta no GitHub nêo salva, é a
    mesma empresa; 3 camadas: GitLab numa conta sem vínculo com token que nêo apaga, fotos datadas no disco, teste de restaurar;
    "Backup que você nunca testou nêo é backup."; "Guia completo em ARCKHÉ AI"; pergunta "Você vai proteger os seus hoje?";
-   hashtags #github #git #backup #seguranca #programacao #ARCKHÉclub). Nada sensível, sem fonte.
+   hashtags #github #git #backup #seguranca #programacao #ARCKHÉ AI). Nada sensível, sem fonte.
    `cd ~/projetos/metricool-linnoff88-dev && EXTRA="YouTube: <link>" ./publicar.sh ~/projetos/arckhe-r7ex/edicoes/2026-11-05-protegendo-seus-repos/video.mp4 ~/projetos/arckhe-r7ex/edicoes/2026-11-05-protegendo-seus-repos/metritds-texto.txt linnoff88-dev/r7ex`
    (vídeo < 60 s → IG + TikTok). Anotar em `metritds.txt`.
 4. **Telegram ARCKHÉ.DEV**: o link do tópico está em `~/projetos/wifi/longrun/2026-11-05-protegendo-seus-repos/canal.md`
