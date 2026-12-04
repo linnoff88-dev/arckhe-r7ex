@@ -1,6 +1,6 @@
 # r7ex — ARCKHÉ's viral reel
 
-[![r7ex — ARCKHÉ's viral reel](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-r7ex/guia/en/)
+[![r7ex — ARCKHÉ's viral reel](https://linnoff88-dev.github.io/arckhe-r7ex/guia/)](https://linnoff88-dev.github.io/arckhe-r7ex/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
