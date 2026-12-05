@@ -72,7 +72,7 @@ partes:
   - etapa: prova
     fala: "O carro sem motorista está há vinte e dois anos em teste. A IA não pede estrada: chega no celular que está na sua mão."
     prende: "comparação que todo mundo entende: o carro demorou, a IA já chegou; explica por que é tão rápido"
-    imagem: "um celular de pé sobre uma mesa escura, a tela acesa soltando um feixe de luz amarela que se abre como uma onda para cima; luz de cARCKHÉ amarela no celular, fundo preto"
+    imagem: "um celular de pé sobre uma mesa escura, a tela acesa soltando um feixe de luz amarela que se abre como uma onda para cima; luz de cinema amarela no celular, fundo preto"
     painel:
       k: "CARRO SEM MOTORISTA · 2004 → 2026"
       contador: {ate: 22, dec: 0, em: "22", cor: "#FACC15", unid: " anos"}

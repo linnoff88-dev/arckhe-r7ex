@@ -55,7 +55,7 @@ abertura:
   cor: amarelo
   cena: "prédio de escritório de vidro à noite sendo devorado por um enxame de pequenos robôs dourados, como formigas
     arrancando a fachada; uma janela acesa com um executivo de costas segurando uma fatura de papel comprida que
-    desce até o chão; preto e amarelo, luz de cARCKHÉ"
+    desce até o chão; preto e amarelo, luz de cinema"
 
 trocas:
   "quinze vezes": "15×"
@@ -121,7 +121,7 @@ partes:
     prende: "máxima curta, com autoridade de quem vende o modelo; a pessoa repete e compartilha"
     logos: [{id: anthropic, nome: Anthropic}]
     imagem: "uma balança antiga de metal: de um lado uma lâmpada acesa em amarelo, do outro uma pilha de moedas
-      pesando mais e afundando; luz de cARCKHÉ lateral, um único assunto, fundo preto, sem letras"
+      pesando mais e afundando; luz de cinema lateral, um único assunto, fundo preto, sem letras"
     painel:
       titulo: "SÓ VALE SE O RESULTADO PAGA"
       cor: "#FACC15"

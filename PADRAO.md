@@ -236,7 +236,7 @@ de enxames: a ideia é boa, mas o custo é proibitivo, e não sei por que ainda 
   cima, com o objeto com dano no centro; nos 3 primeiros segundos a capa troca de quadro a cada ~1 s (§2.1). Ficha antiga sem
   `gancho:` continua com `abertura.branco` + `destaque`.
 - **Imagens:** uma por parte, **UM assunto só em ação dramática** (quebrando, acendendo, se abrindo, sendo puxado), grande,
-  na metade de cima; luz de cARCKHÉ (foco forte ou contraluz com recorte), amarela no assunto ou vermelha #ff2a1f no perigo;
+  na metade de cima; luz de cinema (foco forte ou contraluz com recorte), amarela no assunto ou vermelha #ff2a1f no perigo;
   fundo preto liso e metade de baixo vazia. Na ficha, descreva um objeto + a ação + a sensação; nunca "cinco objetos",
   pilhas, chuva de partículas/papéis ou hologramas. O motor escurece a faixa de baixo (legenda/painel/avatar).
   Calibrado em 19/10/2026: o lote com muita coisa ficou "saturado, muita informação"; o só-neutro ficou "limpo demais,
