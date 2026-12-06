@@ -12,8 +12,8 @@ r7ex is ARCKHÉ's production line for vertical (9:16) reels. You hand it a stron
 
 Made with r7ex itself (10/19/2026, in Portuguese):
 
-- [Reel 1 — "My reels got zero views, 4 batches until it worked"](https://linnoff88-dev.github.io/arckhe-r7ex/guia/assets/videos/r7ex-divulga.mp4)
-- [Reel 2 — "The 7-step reel got old, now there is r7ex"](https://linnoff88-dev.github.io/arckhe-r7ex/guia/assets/videos/r7e-para-r7ex.mp4)
+- [Reel 1 — "My reels got zero views, 4 batches until it worked"](https://linnoff88-dev.github.io/arckhe-r7ex/guia/assets/videos/r7ex-divulga.mp4/)
+- [Reel 2 — "The 7-step reel got old, now there is r7ex"](https://linnoff88-dev.github.io/arckhe-r7ex/guia/assets/videos/r7e-para-r7ex.mp4/)
 
 They also play in the guide, Examples section.
 

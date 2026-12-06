@@ -12,8 +12,8 @@ r7ex es la línea de producción de reels verticales (9:16) de ARCKHÉ. Tú entr
 
 Hechos con el propio r7ex (19/10/2026, en portugués):
 
-- [Reel 1 — "Mis reels tuvieron cero vistas, 4 lotes hasta acertar"](https://linnoff88-dev.github.io/arckhe-r7ex/guia/assets/videos/r7ex-divulga.mp4)
-- [Reel 2 — "El reel de 7 etapas quedó viejo, ahora existe el r7ex"](https://linnoff88-dev.github.io/arckhe-r7ex/guia/assets/videos/r7e-para-r7ex.mp4)
+- [Reel 1 — "Mis reels tuvieron cero vistas, 4 lotes hasta acertar"](https://linnoff88-dev.github.io/arckhe-r7ex/guia/assets/videos/r7ex-divulga.mp4/)
+- [Reel 2 — "El reel de 7 etapas quedó viejo, ahora existe el r7ex"](https://linnoff88-dev.github.io/arckhe-r7ex/guia/assets/videos/r7e-para-r7ex.mp4/)
 
 También se reproducen en la guía, sección Ejemplos.
 

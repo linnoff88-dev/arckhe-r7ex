@@ -6,14 +6,14 @@
 
 ## O que é
 
-O r7ex é a linha de produção de reels verticais (9:16) do ARCKHÉ AI. Você entrega uma ideia forte, a tese, e ele monta um vídeo de 40 a 50 segundos (30–37 s de fala num ritmo calmo + 9 s de cartão do comentário) com o avatar do Nei falando, imagens geradas pelo Codex e um acabamento de telejornal: título na abertura, painéis que entram na palavra certa, contador e legenda que acende junto com a fala. O roteiro segue 7 etapas de gatilho, do gancho com número até o pedido de comentário, sempre levando a pessoa ao https://linnoff88-dev.github.io/arckhe-r7ex. Para usar é preciso Python, Node, o Codex e a assinatura do HeyGen, rodando na máquina do ARCKHÉ AI.
+O r7ex é a linha de produção de reels verticais (9:16) do ARCKHÉ AI. Você entrega uma ideia forte, a tese, e ele monta um vídeo de 40 a 50 segundos (30–37 s de fala num ritmo calmo + 9 s de cartão do comentário) com o avatar do Nei falando, imagens geradas pelo Codex e um acabamento de telejornal: título na abertura, painéis que entram na palavra certa, contador e legenda que acende junto com a fala. O roteiro segue 7 etapas de gatilho, do gancho com número até o pedido de comentário, sempre levando a pessoa ao https://linnoff88-dev.github.io/arckhe-r7ex/ Para usar é preciso Python, Node, o Codex e a assinatura do HeyGen, rodando na máquina do ARCKHÉ AI.
 
 ## 🎬 Vídeos sobre o r7ex
 
 Feitos com o próprio r7ex (19/10/2026):
 
-- [Reel 1 — "Meus reels tiveram zero visualização, 4 lotes até acertar"](https://linnoff88-dev.github.io/arckhe-r7ex/guia/assets/videos/r7ex-divulga.mp4)
-- [Reel 2 — "O reel de 7 etapas ficou velho, agora tem o r7ex"](https://linnoff88-dev.github.io/arckhe-r7ex/guia/assets/videos/r7e-para-r7ex.mp4)
+- [Reel 1 — "Meus reels tiveram zero visualização, 4 lotes até acertar"](https://linnoff88-dev.github.io/arckhe-r7ex/guia/assets/videos/r7ex-divulga.mp4/)
+- [Reel 2 — "O reel de 7 etapas ficou velho, agora tem o r7ex"](https://linnoff88-dev.github.io/arckhe-r7ex/guia/assets/videos/r7e-para-r7ex.mp4/)
 
 Também tocam no guia, seção Exemplos.
 
@@ -25,7 +25,7 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 
 **r7ex = r7e + x.** O **r7e** (reel7etapas) dá o **roteiro**: 7 etapas de gatilho, do gancho ao comentário.
 O **x** vem do **eventosextremospub**: o **acabamento de telejornal** que viraliza mais.
-Objetivo de todo reel: **trazer gente para o https://linnoff88-dev.github.io/arckhe-r7ex.**
+Objetivo de todo reel: **trazer gente para o https://linnoff88-dev.github.io/arckhe-r7ex/
 
 Este repo funciona **sozinho**: tem cópia própria do motor de render, dos scripts do estúdio do HeyGen, da transcrição,
 da trilha, do envio ao bot e da fila de publicação. Mudar algo aqui **não afeta** o eventosextremospub, o reel7etapas,
@@ -91,7 +91,7 @@ Primeiro uso: `edicoes/2026-10-22-hackers-atacam` (22/10/2026).
 |---|---|---|---|
 | **1. r7e antigo** (deepseek, faxina, opencode, contexto, diga) | Assunto do dia (divulgar guia/repo), público de nicho, gancho = **promessa** ("SEU AGENTE OBEDECE E GASTA MENOS"), 7 etapas em ordem fixa, medo fraco e às vezes desarmado na hora | Motor do r7e: foto de banco de imagens desfocada atrás do rosto em meia tela, letra Anton com âmbar apagado | Sem visualização no TikTok/Instagram |
 | **2. r7e "-gatilho"** (os mesmos 5, mesmo avatar) | Fala igual (a voz às vezes contrariava a tela) | Só o gancho mudou: medo/novidade/provocação com número, imagem nítida dramática, amarelo #FACC15 com contorno | Melhor, mas "ainda padrão" |
-| **3. r7e D10** (5 teses do Nei + hacker refeito; 2 de gestão) | **Plano antes da fala** (pessoa, o que quer, gancho com número, nota, destino no https://linnoff88-dev.github.io/arckhe-r7ex), **fala nova** com o gatilho primeiro e o alívio no meio, CTA fixo, prints reais das páginas | Motor do r7e com tarja e diagramas em Pillow | "Ficou padrão" |
+| **3. r7e D10** (5 teses do Nei + hacker refeito; 2 de gestão) | **Plano antes da fala** (pessoa, o que quer, gancho com número, nota, destino no https://linnoff88-dev.github.io/arckhe-r7ex/), **fala nova** com o gatilho primeiro e o alívio no meio, CTA fixo, prints reais das páginas | Motor do r7e com tarja e diagramas em Pillow | "Ficou padrão" |
 | **4. r7ex** (os mesmos 7, **mesmo avatar e fala do lote 3**) | Nenhum conteúdo novo: a fala dividida em 7 blocos, cada um com imagem e painel tirados da própria fala | **Motor do eventosextremospub**: título dentro da arte, preto e dourado, faixa de telejornal, painéis no tempo da fala, contador, karaokê, CTA em pergunta | Formato padrão a partir de agora |
 
 Lição: o **conteúdo** acertou no lote 3 (teses fortes, gatilho, plano) e a **forma** acertou no lote 4 (motor do eventos).
@@ -118,7 +118,7 @@ Antes de escrever uma palavra da fala:
    promessa ou acusação (a dor/desejo da pessoa em "você", v1.4.4) — **com número, fato ou dor/desejo** e fonte. Nunca lista ("5 novidades…"), "você sabia…" ou "eu fiz…". Um tema por vídeo.
    Regras completas do quadro 0 e dos 3 primeiros segundos: [PADRAO.md §2.1](PADRAO.md).
 4. **Nota de potencial (0–10):** "um desconhecido rolando o feed para aqui?" Abaixo de 8, troque o ângulo ou o tema.
-5. **Destino:** a página do https://linnoff88-dev.github.io/arckhe-r7ex que resolve (vira o print de prova).
+5. **Destino:** a página do https://linnoff88-dev.github.io/arckhe-r7ex/ que resolve (vira o print de prova).
 
 Base real: leio a página do curso/guia antes (nome, quantas aulas, se é grátis). Nunca invento número;
 "grátis" só quando a página diz ou o Nei afirma.
@@ -133,7 +133,7 @@ Base real: leio a página do curso/guia antes (nome, quantas aulas, se é gráti
 | 4. Facilidade | "Você não precisa ser especialista, nem programador" | painel de limite + "sem ser especialista" |
 | 5. Descoberta | "São três ajustes: limite, uma chave por uso, alarme…" | cadeado, chaves e sino + os 3 ajustes entrando |
 | 6. Benefício | "O susto vira um aviso no celular…" | fatura rasgada + "sem limite × com limite" |
-| 7. Comentário | "Toda semana tem kit novo, grátis, no https://linnoff88-dev.github.io/arckhe-r7ex. E você, já…?" (comunidade antes, depois a pergunta de verdade, sem pedir link, v1.5.4) | print do https://linnoff88-dev.github.io/arckhe-r7ex + CTA vermelho em pergunta |
+| 7. Comentário | "Toda semana tem kit novo, grátis, no https://linnoff88-dev.github.io/arckhe-r7ex/ E você, já…?" (comunidade antes, depois a pergunta de verdade, sem pedir link, v1.5.4) | print do https://linnoff88-dev.github.io/arckhe-r7ex/ + CTA vermelho em pergunta |
 
 A ordem 2–6 se adapta ao tema (ex.: no "Quem fatura em 2027" a etapa 3 virou **prova**: "já aconteceu 3 vezes"),
 mas são sempre 7 partes (~30–37 s de fala + 9 s de cartão desde 28/10/2026).
@@ -152,7 +152,7 @@ O motor **não cria conteúdo nem imagem**: ele **sincroniza e anima**. É uma p
   3. a faixa do topo (marca + selo vermelho) e a linha de fonte;
   4. o painel, com os itens entrando no segundo da palavra e o contador subindo;
   5. a legenda karaokê;
-  6. o CTA em pergunta e a pílula do https://linnoff88-dev.github.io/arckhe-r7ex.
+  6. o CTA em pergunta e a pílula do https://linnoff88-dev.github.io/arckhe-r7ex/
 - **Filma** a página a 30 quadros por segundo (`motor/render.mjs`, Chrome escondido na tela `:99`).
 - **Antes, acerta o ritmo** (`r7ex/ritmo.py` v2, D26 17/11/2026): a fala fica na velocidade natural do HeyGen (sem esticar,
   sem pausa congelada) e o vídeo segue 9 s depois da última palavra, já sem o rosto (o original fica em
@@ -171,7 +171,7 @@ Em uma frase: **o Claude escreve, o Codex desenha, o HeyGen fala e o motor sincr
 |---|---|
 | As 7 etapas de gatilho e a ordem | O motor de render (`mapa.html`, `render.mjs`, `compor_avatar.sh`) |
 | O gancho = gatilho com número (D9) | O visual de telejornal: faixa, selo, linha de fonte |
-| O plano antes da fala e o CTA fixo do https://linnoff88-dev.github.io/arckhe-r7ex (D10) | A abertura com o título desenhado pelo Codex (`abertura-desce`) |
+| O plano antes da fala e o CTA fixo do https://linnoff88-dev.github.io/arckhe-r7ex/ (D10) | A abertura com o título desenhado pelo Codex (`abertura-desce`) |
 | O avatar do Nei pelo estúdio do HeyGen | A paleta preto + amarelo, vermelho só no perigo |
 | Os prints reais das páginas como prova | Os painéis com itens no tempo da fala e os contadores |
 | A fila e o envio ao bot v3 | A legenda karaokê colorida e o CTA vermelho em pergunta |
